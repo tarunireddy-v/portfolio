@@ -1,0 +1,65 @@
+.hero {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 120px;
+}
+
+h1.name {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(48px, 8.4vw, 118px);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+h1.name .last {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--moon);
+  display: block;
+}
+
+.role-line {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--moon-soft);
+  margin-top: 30px;
+}
+
+.hero-statement {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: clamp(17px, 2vw, 22px);
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 620px;
+  margin-top: 26px;
+}
+
+.hero-links {
+  display: flex;
+  gap: 34px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.hero-links a {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line-strong);
+  transition: all 0.3s ease;
+}
+
+.hero-links a:hover {
+  color: var(--ink);
+  border-color: var(--moon);
+}

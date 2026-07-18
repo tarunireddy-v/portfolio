@@ -1,0 +1,77 @@
+.contact-section {
+  text-align: center;
+  padding-bottom: 64px;
+}
+
+.contact-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(34px, 5.5vw, 68px);
+  line-height: 1.08;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.contact-support {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-faint);
+  max-width: 540px;
+  margin: 24px auto 0;
+}
+
+.contact-title .accent {
+  font-style: italic;
+  color: var(--moon);
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 44px;
+  font-family: var(--mono);
+  font-size: clamp(15px, 2vw, 19px);
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--moon-soft);
+  transition: all 0.3s ease;
+}
+
+.contact-email:hover {
+  color: var(--moon);
+  box-shadow: 0 12px 30px -10px rgba(188, 214, 247, 0.4);
+}
+
+.contact-socials {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 64px;
+}
+
+.contact-socials a {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  transition: color 0.3s ease;
+}
+
+.contact-socials a:hover {
+  color: var(--ink);
+}
+
+@media (max-width: 700px) {
+  .contact-section {
+    padding-bottom: 52px;
+  }
+
+  .contact-socials {
+    margin-top: 48px;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+}

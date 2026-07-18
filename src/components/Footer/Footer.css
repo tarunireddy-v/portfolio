@@ -1,0 +1,10 @@
+.site-footer {
+  text-align: center;
+  padding: 22px 8vw 52px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+  position: relative;
+  z-index: 2;
+}
